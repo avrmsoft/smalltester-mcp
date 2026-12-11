@@ -1,6 +1,6 @@
 # Small Tester MCP
 
-Let your AI assistant drive Chrome and turn what it did into browser tests that replay with no AI.
+Let your AI assistant drive Chrome and turn what it did into browser tests.
 
 `smalltester-mcp` connects your AI assistant to [Small Tester](https://avrmsoft.com/smalltester?utm_source=github&utm_medium=repo&utm_campaign=mcp-listing),
 a Chrome extension for AI test automation without code. It gives the assistant two things:
