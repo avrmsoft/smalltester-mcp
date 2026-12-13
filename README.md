@@ -1,5 +1,7 @@
 # Small Tester MCP
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/avrmsoft/smalltester-mcp)
+
 Let your AI assistant drive Chrome and turn what it did into browser tests.
 
 `smalltester-mcp` connects your AI assistant to [Small Tester](https://avrmsoft.com/smalltester?utm_source=github&utm_medium=repo&utm_campaign=mcp-listing),
